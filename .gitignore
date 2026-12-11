@@ -1,0 +1,17 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Documents de cours (énoncés, corrigés) : ne pas publier
+*.pdf
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
